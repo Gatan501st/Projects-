@@ -20,10 +20,8 @@ I aim to bridge AI, automation, and network defense to create adaptive, intellig
 | Skill                                         | Associated Project / Lab                                                                 |
 |----------------------------------------------|-------------------------------------------------------------------------------------------|
 | Network Configuration                         | [Detection Lab](#detection-lab)                                                          |
-| Network Traffic Monitoring                    | [Detection Lab](#detection-lab)                                                          |
 | Simple Port Scanning                          | [SOC Automation Lab](#soc-automation-lab)                                                |
 | Security Information and Event Management (SIEM) | [Failed RDP to IP Geolocation](#failed-rdp-to-ip-geolocation)                            |
-| Case Management with TheHive                  | [SOC Automation Lab](#soc-automation-lab)                                                |
 | Scripting and Automation for Threat Mitigation | [SOC Automation Lab](#soc-automation-lab)                                                |
 | Vulnerability Management                      | [OpenVAS Vulnerability Assessment](#openvas-vulnerability-assessment)                    |
 | Malware Analysis and Sandboxing               | [AI-Powered Malware Analysis Sandbox](#ai-powered-malware-analysis-sandbox)              |
