@@ -83,6 +83,7 @@ A Kali Linux attacker with Windows 10 and Windows 11 targets, used to generate a
 
 ### ESP32 Marauder  
 A Wi-Fi and Bluetooth security testing tool, built with an ESP32 and the open-source [Marauder firmware](https://github.com/justcallmekoko/ESP32Marauder).  
+See [`esp32-marauder`](esp32-marauder)  
 
 ---
 
