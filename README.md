@@ -71,7 +71,7 @@ Static and dynamic analysis of malware samples in isolated virtual machines.
 - Checks hashes, entropy, imports and signatures before running a sample.  
 - Watches the sample run with Process Monitor and Sysmon, and reviews the events in Wazuh.  
 
-Read the [write-ups](https://github.com/Gatan501st/soc-home-lab/tree/main/malware-analysis)  
+Read the [write-ups](https://github.com/Gatan501st/malware-analysis)  
 
 ---
 
@@ -83,6 +83,7 @@ A Kali Linux attacker with Windows 10 and Windows 11 targets, used to generate a
 
 ### ESP32 Marauder  
 A Wi-Fi and Bluetooth security testing tool, built with an ESP32 and the open-source [Marauder firmware](https://github.com/justcallmekoko/ESP32Marauder).  
+See [iot-security](https://github.com/Gatan501st/iot-security/tree/main/esp32-marauder)  
 
 ---
 
