@@ -17,16 +17,15 @@ I aim to bridge AI, automation, and network defense to create adaptive, intellig
 
 ## Skills and Associated Projects  
 
-| Skill                                         | Associated Project / Lab                                                                 |
-|----------------------------------------------|-------------------------------------------------------------------------------------------|
-| Network Configuration                         | [Campus Network Lab](#campus-network-lab)                                                |
-| Python and TCP Port Scanning                  | [Port Scanner](#port-scanner)                                                            |
-| CI/CD, Docker and Kubernetes                  | [University Group Projects](#university-group-projects-2025)                             |
-| Security Information and Event Management (SIEM) | [Failed RDP to IP Geolocation](#failed-rdp-to-ip-geolocation)                            |
-| Scripting and Automation for Threat Mitigation | [SOC Automation Lab](#soc-automation-lab)                                                |
-| Vulnerability Management                      | [OpenVAS Vulnerability Assessment](#openvas-vulnerability-assessment)                    |
-| Malware Analysis and Sandboxing               | [AI-Powered Malware Analysis Sandbox](#ai-powered-malware-analysis-sandbox)              |
-| Phishing Detection using Deep Learning        | [DeepPhish Email Security Scanner](#deepphish-email-security-scanner)                     |
+| Skill | Project |
+|---|---|
+| SIEM and log analysis | [Wazuh SIEM Lab](#wazuh-siem-lab), [Failed RDP to IP Geolocation](#failed-rdp-to-ip-geolocation) |
+| Malware analysis | [Malware Analysis with FLARE VM and REMnux](#malware-analysis-with-flare-vm-and-remnux) |
+| Offensive testing | [Attack Lab](#attack-lab), [ESP32 Marauder](#esp32-marauder) |
+| Networking | [Campus Network Lab](#campus-network-lab) |
+| Python | [Port Scanner](#port-scanner) |
+| CI/CD, Docker and Kubernetes | [University Group Projects](#university-group-projects-2025) |
+| Machine learning | [DeepPhish Email Security Scanner](#deepphish-email-security-scanner) |
 
 ---
 
@@ -57,19 +56,29 @@ Coursework built in teams. This lists the parts I worked on; each repo's history
 
 ---
 
-### Detection Lab  
-A virtualized network environment for analyzing network behavior and testing detection tools.  
-- Configured isolated internal and DMZ networks.  
-- Deployed **Suricata**, **Zeek**, and **Wireshark** for packet inspection and analysis.  
-- Collected and forwarded logs to **Wazuh SIEM** for centralized monitoring.  
+### Wazuh SIEM Lab  
+A home lab that sends Windows and Linux logs to a Wazuh server.  
+- Runs Sysmon on the Windows machines for process, network and image-load events.  
+- Archives every event so it can be searched after a test.  
+- Uses custom Wazuh rules and active response to test detections.  
 
 ---
 
-### SOC Automation Lab  
-An integrated environment for security automation and incident response.  
-- Configured **TheHive**, **Cortex**, and **Wazuh** for alert correlation and case management.  
-- Developed Python scripts for automated IOC extraction and alert enrichment.  
-- Automated responses for brute-force and port scan detections using **SOAR workflows**.  
+### Malware Analysis with FLARE VM and REMnux  
+Static and dynamic analysis of malware samples in isolated virtual machines.  
+- Checks hashes, entropy, imports and signatures before running a sample.  
+- Watches the sample run with Process Monitor and Sysmon, and reviews the events in Wazuh.  
+
+---
+
+### Attack Lab  
+A Kali Linux attacker with Windows 10 and Windows 11 targets, used to generate activity for the SIEM to detect.  
+- Practised service enumeration, SMB testing and command and control with Nmap, CrackMapExec, Metasploit and AdaptixC2.  
+
+---
+
+### ESP32 Marauder  
+A Wi-Fi and Bluetooth security testing tool, built with an ESP32 and the open-source [Marauder firmware](https://github.com/justcallmekoko/ESP32Marauder).  
 
 ---
 
@@ -80,22 +89,6 @@ An internet-facing Azure VM that sends failed RDP logons to Microsoft Sentinel a
 - Built the attack map with KQL in a Sentinel workbook.  
 
 Now in its own repo: [Azure-Honeypot](https://github.com/Gatan501st/Azure-Honeypot)  
-
----
-
-### OpenVAS Vulnerability Assessment  
-Performed vulnerability scanning and management using **Greenbone OpenVAS**.  
-- Conducted authenticated and unauthenticated scans on Windows and Linux systems.  
-- Analyzed CVSS scores and generated risk-based vulnerability reports.  
-- Integrated scan results with **Wazuh** for centralized alerting and remediation tracking.  
-
----
-
-### AI-Powered Malware Analysis Sandbox  
-Developed a custom sandbox for dynamic and static malware analysis.  
-- Built using **FLARE VM**, **REMnux**, and **Cuckoo Sandbox**.  
-- Integrated AI models to analyze extracted strings, PE metadata, and behavior logs.  
-- Automatically generated **YARA rules** and report summaries for SOC ingestion.  
 
 ---
 
@@ -112,19 +105,13 @@ A browser-based phishing detection system using Deep Learning.
 ### Network & Analysis Tools  
 <div>
     <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
     <img src="https://img.shields.io/badge/-Wazuh-00BFFF?&style=for-the-badge&logo=Wazuh&logoColor=white" />
-    <img src="https://img.shields.io/badge/-OpenVAS-78BE20?&style=for-the-badge&logo=OpenVAS&logoColor=white" />
 </div>
 
 ### Endpoint & Sandbox Tools  
 <div>
     <img src="https://img.shields.io/badge/-FLARE%20VM-2B2B2B?&style=for-the-badge&logo=windows&logoColor=white" />
     <img src="https://img.shields.io/badge/-REMnux-CC0000?&style=for-the-badge&logo=linux&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Cuckoo%20Sandbox-000000?&style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/-TheHive-F7B500?&style=for-the-badge&logo=apachehive&logoColor=black" />
-    <img src="https://img.shields.io/badge/-Cortex-20232A?&style=for-the-badge&logo=python&logoColor=white" />
 </div>
 
 ### Machine Learning & Development  
