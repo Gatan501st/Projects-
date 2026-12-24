@@ -48,10 +48,12 @@ An integrated environment for security automation and incident response.
 ---
 
 ### Failed RDP to IP Geolocation  
-A Wazuh-based project that maps failed RDP attempts to their geolocation for SOC visualization.  
-- Parsed Windows logs for failed RDP events.  
-- Integrated with **GeoLite2** to enrich alerts with attacker location data.  
-- Generated dashboards for live attack visualization.  
+An internet-facing Azure VM that sends failed RDP logons to Microsoft Sentinel and plots them on a world map.  
+- Collected failed logons (Event ID 4625) from the Windows Security log.  
+- Added attacker location data with a PowerShell script and the ipgeolocation.io API.  
+- Built the attack map with KQL in a Sentinel workbook.  
+
+Now in its own repo: [Azure-Honeypot](https://github.com/Gatan501st/Azure-Honeypot)  
 
 ---
 
