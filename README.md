@@ -62,12 +62,16 @@ A home lab that sends Windows and Linux logs to a Wazuh server.
 - Archives every event so it can be searched after a test.  
 - Uses custom Wazuh rules and active response to test detections.  
 
+See [soc-home-lab](https://github.com/Gatan501st/soc-home-lab)  
+
 ---
 
 ### Malware Analysis with FLARE VM and REMnux  
 Static and dynamic analysis of malware samples in isolated virtual machines.  
 - Checks hashes, entropy, imports and signatures before running a sample.  
 - Watches the sample run with Process Monitor and Sysmon, and reviews the events in Wazuh.  
+
+Read the [write-ups](https://github.com/Gatan501st/soc-home-lab/tree/main/malware-analysis)  
 
 ---
 
