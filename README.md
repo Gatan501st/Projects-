@@ -5,7 +5,7 @@ Feel free to explore the code and project descriptions to get a better understan
 
 <a href="https://www.linkedin.com/in/gatanna-waruinge-807413290"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>  
 
-I am a current undergraduate with a profound interest in technology and a dedication to solving complex problems through practical and analytical approaches.  
+I'm a Computer Science graduate (Strathmore University, 2026) working in cybersecurity. This repo holds my smaller projects. The bigger ones have their own repos, linked below.  
 
 ---
 
@@ -19,17 +19,43 @@ I aim to bridge AI, automation, and network defense to create adaptive, intellig
 
 | Skill                                         | Associated Project / Lab                                                                 |
 |----------------------------------------------|-------------------------------------------------------------------------------------------|
-| Network Configuration                         | [Detection Lab](#detection-lab)                                                          |
-| Simple Port Scanning                          | [SOC Automation Lab](#soc-automation-lab)                                                |
+| Network Configuration                         | [Campus Network Lab](#campus-network-lab)                                                |
+| Python and TCP Port Scanning                  | [Port Scanner](#port-scanner)                                                            |
+| CI/CD, Docker and Kubernetes                  | [University Group Projects](#university-group-projects-2025)                             |
 | Security Information and Event Management (SIEM) | [Failed RDP to IP Geolocation](#failed-rdp-to-ip-geolocation)                            |
 | Scripting and Automation for Threat Mitigation | [SOC Automation Lab](#soc-automation-lab)                                                |
 | Vulnerability Management                      | [OpenVAS Vulnerability Assessment](#openvas-vulnerability-assessment)                    |
 | Malware Analysis and Sandboxing               | [AI-Powered Malware Analysis Sandbox](#ai-powered-malware-analysis-sandbox)              |
-| Phishing Detection using Deep Learning        | [DeepPhish Email Security Scanner](#deephish-email-security-scanner)                     |
+| Phishing Detection using Deep Learning        | [DeepPhish Email Security Scanner](#deepphish-email-security-scanner)                     |
 
 ---
 
 ## Featured Projects  
+
+### Campus Network Lab  
+A three-site campus network in Cisco Packet Tracer, with redundant lab uplinks, DHCP for each user site and a separate server room for DNS.  
+See [`network-lab`](network-lab)  
+
+---
+
+### Port Scanner  
+A small TCP port scanner in Python that uses only the standard library.  
+See [`port-scanner`](port-scanner)  
+
+---
+
+### University Group Projects (2025)  
+Coursework built in teams. This lists the parts I worked on; each repo's history shows who did what.  
+
+| Project | My part |
+|---|---|
+| [Expense Tracker on Kubernetes](https://github.com/Arnold-Og/Expense-Tracker-Kubernetes) | Wrote the first version of the GitHub Actions workflow that deploys the manifests to the cluster |
+| [Docker Load Balancer](https://github.com/annKimani-ICS/Docker_Load_Balancer) | Worked on the Flask load balancer, its consistent hashing, and the load tests |
+| [Kubernetes Distributed Systems](https://github.com/annKimani-ICS/Kubernetes-Distributed-Systems) | Split the deployments from the services, and added Secrets, a ConfigMap and environment variables |
+| [Market Analysis Study](https://github.com/Arnold-Og/Market-Analysis-Study) | Built the Random Forest notebook that predicts financial stress level |
+| [Farmer's Market](https://github.com/lorna-nyabuto/Farmer-s-Market) | Built the product catalogue in PHP and the landing page |
+
+---
 
 ### Detection Lab  
 A virtualized network environment for analyzing network behavior and testing detection tools.  
